@@ -1,0 +1,11 @@
+{
+  "name": "iobt-viewer",
+  "version": "1.0.0",
+  "main": "viewer.js",
+  "scripts": {
+    "start": "node viewer.js"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
